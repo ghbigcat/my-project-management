@@ -5,6 +5,29 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - 2026-12-02
+
+### Added
+
+- **项目章程六件套**（`references/req-decomposer.md`）：交付范围、非目标（non-goals）、成功判据、交付物分解、里程碑置信度、RACI
+  - 新增「非目标为什么必须单列」三条写法：一条非目标配一条理由 / 不把做不到的事写成非目标 / 每条要能在范围表里找到相邻项
+  - 新增「RACI 每行恰好一个 A」三条判据，附 PSP 项目 RACI 骨架表（注意 AE 转报行的 A 在客户医学部，不在服务商）
+- **计划基准三个数值纪律**（`references/progress-manager.md`）
+  - 三值估算 `E=(O+4M+P)/6`、`σ=(P−O)/6`，任务级不必算，里程碑级必须算
+  - 对外日期必须标分位：内部排期用 P50，客户承诺与合同附件用 P85
+  - 关键路径靠依赖图算，不靠时长排序；附 Mermaid 甘特写法（`crit` 只是视觉标记，路径本身要先算出来）
+- **状态色判据必须书面化**（`references/observability.md`）
+  - 三条纪律：判据在启动时写进章程 / 颜色不留给人工裁量 / 换色必须留痕
+  - 判据须为可复算布尔式，附写法对照表；反面判据四症状（连续全绿、无分子分母、红黄项无行动项、色与数值矛盾）
+  - 安全性指标不设黄区：AE 转报及时率等一例迟报即红
+- **统一输出规范第 6 条边界声明**：上述三项改为强制项，不再只写在 reference 里
+
+### Changed
+
+- 四端同步补边界声明：根 `SKILL.md`、`.claude/skills/my-project-management/SKILL.md`、`openclaw/SKILL.md`、`AGENTS.md`
+- 三个 `references/` 文件在三处分发位置（根目录 / `.claude/` / `openclaw/`）同步更新
+- 重新打包 `my-project-management.skill`
+
 ## [1.4.0] - 2026-10-21
 
 ### Added
